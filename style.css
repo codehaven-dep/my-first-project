@@ -1,0 +1,144 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  line-height: 1.6;
+}
+
+/* منو */
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  overflow: hidden;
+  display: flex;
+  justify-content: right;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  flex-wrap: wrap;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+li a:hover {
+  background-color: #444;
+}
+
+/* محتوا */
+.content {
+  padding-top: 70px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.section {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.section img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.3);
+}
+
+/* دکمه بازگشت */
+.back-to-top {
+  display: block;
+  text-align: right;
+  margin: 40px 0;
+}
+
+.back-to-top a {
+  text-decoration: none;
+}
+
+.back-to-top a:hover {
+  color: black;
+}
+
+/* متن‌ها */
+pre {
+  font-family: tahoma, sans-serif;
+  font-size: 18px;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  text-align: justify;
+  direction: rtl;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 100px;
+  color: rgb(0, 0, 0);
+  font-size: 24px;
+}
+
+.hy {
+  text-align: center;
+}
+
+section {
+  background: linear-gradient(135deg,#8a2be2,#1e90ff);
+  border: none;
+  border-radius: 12px;
+  padding: 20px;
+  color: #fff;
+}
+
+#ji {
+  text-decoration: none;
+  color: rgb(144, 235, 188);
+}
+
+h2 {
+  text-align: center;
+}
+
+.po {
+  color: white;
+}
+
+/* 📱 Media Query برای موبایل */
+@media (max-width: 768px) {
+  ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  li a {
+    padding: 10px;
+    font-size: 16px;
+  }
+
+  .content {
+    padding: 80px 20px 20px;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+
+  pre {
+    font-size: 16px;
+  }
+
+  .section img {
+    max-width: 100%;
+  }
+
+  section {
+    padding: 15px;
+  }
+}
